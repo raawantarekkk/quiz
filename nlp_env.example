@@ -1,0 +1,9 @@
+SUMMARIZATION_PROVIDER=huggingface
+HUGGINGFACE_MODEL=Falconsai/text_summarization
+HOST=0.0.0.0
+PORT=8000
+LOG_LEVEL=info
+MAX_INPUT_LENGTH=50000
+# If using OpenAI provider instead:
+# SUMMARIZATION_PROVIDER=openai
+# OPENAI_API_KEY=sk-...

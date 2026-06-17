@@ -1,0 +1,11 @@
+PORT=3000
+# Set this to your Railway nlp-service URL after deploying it:
+NLP_SERVICE_URL=https://your-nlp-service.railway.app
+MAX_FILE_SIZE_MB=10
+LOG_LEVEL=info
+REQUEST_TIMEOUT_MS=120000
+NODE_ENV=production
+ALLOWED_ORIGINS=*
+API_KEY=
+RATE_LIMIT_WINDOW_MS=60000
+RATE_LIMIT_MAX=30
